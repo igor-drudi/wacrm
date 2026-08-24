@@ -15,7 +15,7 @@
     "createAccount": "Create account"
   },
   "Sidebar": {
-    "title": "DRIN CRM",
+    "title": "DRIN WHATS",
     "dashboard": "Dashboard",
     "inbox": "Inbox",
     "notifications": "Notifications",
@@ -1835,7 +1835,7 @@
   "Signup": {
     "title": "Create account",
     "titleInvite": "Create account & join",
-    "description": "Get started with DRIN CRM",
+    "description": "Get started with DRIN WHATS",
     "descriptionInvite": "Verify your email, then accept the invitation to join your team.",
     "checkEmailTitle": "Check your email",
     "checkEmailBodyBefore": "We've sent a confirmation link to",
